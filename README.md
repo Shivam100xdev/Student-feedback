@@ -5,7 +5,7 @@ A production‑ready, university‑grade SaaS for anonymous student feedback, re
 ## Features
 - **QR‑based anonymous feedback submission** – minimal UI, privacy‑first.
 - **Google login** with any Google account (personal Gmail works) **or college login id + password**.
-- Multilingual UI (English, Hindi, Kannada, Maithili).
+- Multilingual UI (English, Hindi,Maithili).
 - Automatic sentiment, language, abuse detection, severity scoring.
 - Smart complaint prioritization, duplicate detection, SLA & escalation.
 - Student dashboard with ticket tracking & notifications.
