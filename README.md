@@ -125,7 +125,6 @@ If PostgreSQL is not provisioned, the same logins can come from `COLLEGE_ACCOUNT
 
 ### 3. Microsoft (optional)
 
-Set `MICROSOFT_CLIENT_ID` / `MICROSOFT_CLIENT_SECRET` (and `MICROSOFT_TENANT_ID` if your college is single-tenant) to enable the Microsoft button; it stays disabled otherwise.
 
 ## Extending
 - **Add new categories** – update `CATEGORY_KEYWORDS` in `src/lib/engine/classifier.ts`.
