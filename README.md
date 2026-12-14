@@ -12,7 +12,6 @@ A production‑ready, university‑grade SaaS for anonymous student feedback, re
 - Admin dashboard with live charts, heatmap, and department performance.
 - Authority dashboard for sensitive cases.
 - CSV/PDF report export and public “You Said, We Did” wall.
-- Audits, role‑based access, PII redaction.
 
 ## Tech Stack
 - Next.js 14 (App Router) – React 18
